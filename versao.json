@@ -1,13 +1,19 @@
 {
-  "versao": "1.7.0",
-  "build": 8,
+  "versao": "1.7.1",
+  "build": 9,
   "notas": [
-    "Espaço de UV com costuras, linha reta com Shift, carimbo de imagem, desgaste nas quinas com material, tela inicial com formas e recentes, e abas que você escolhe e fecha."
+    "Versão de teste: confere se o aviso de atualização aparece. No PC, agora a atualização instala sozinha."
   ],
   "android": {
-    "versionCode": 8,
-    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.7.0/Hefesto.apk",
-    "sha256": "b34c07a769cb994e238cc4716e9f698d4213a87af8102ad519826c9ba67c7cad",
+    "versionCode": 9,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.7.1/Hefesto.apk",
+    "sha256": "66106701d05920544660a7d4da6072d113ccf355dbb5ba39b6837b69a2d23c2e",
+    "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
+  },
+  "pc": {
+    "versao": "1.7.1",
+    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.7.1/hefesto-web.json",
+    "sha256": "addb999d14a6ab37cb946c594e20c90d84733e45025ca7bd13f745b8eb33bfed",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "web": {
