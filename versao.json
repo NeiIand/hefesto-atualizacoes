@@ -1,0 +1,16 @@
+{
+  "versao": "1.7.0",
+  "build": 8,
+  "notas": [
+    "Espaço de UV com costuras, linha reta com Shift, carimbo de imagem, desgaste nas quinas com material, tela inicial com formas e recentes, e abas que você escolhe e fecha."
+  ],
+  "android": {
+    "versionCode": 8,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.7.0/Hefesto.apk",
+    "sha256": "b34c07a769cb994e238cc4716e9f698d4213a87af8102ad519826c9ba67c7cad",
+    "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
+  },
+  "web": {
+    "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
+  }
+}
