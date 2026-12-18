@@ -1,21 +1,22 @@
 {
-  "versao": "1.10.0",
-  "build": 13,
+  "versao": "1.11.0",
+  "build": 14,
   "notas": [
-    "Nova aba Realista HD na biblioteca, com 16 texturas realistas: tábuas, madeira, tijolo, azulejo, concreto, mármore, pedra, calçamento, grama, terra, areia, metal escovado, metal enferrujado, ouro, tecido e couro.",
-    "As texturas HD ficam nítidas com textura de 1024 ou 2048 (ao abrir o modelo) ou com Pixels/unid. 128.",
-    "As texturas HD são criadas na hora em que você usa, então o app quase não ficou maior."
+    "Pincéis inteligentes (ferramenta nova, tecla S): 31 pincéis que desenham sozinhos, como rachadura, desgaste, pedregulho, flor, olho, zíper, costura, rebite, musgo, ferrugem e gotas. Cada um tem versão Pixel e HD.",
+    "O traço continua editável depois de desenhado: mova os pontos, mova ou gire o traço inteiro, e mude espaçamento, dentes e cores no painel Pincel.",
+    "Relevo (mapa de normal) em Sombra auto: aparece na tela e sai na exportação, em PNG e dentro do GLB.",
+    "Interface um pouco menor, com o tamanho ajustável em Configurações > Tamanho da interface."
   ],
   "android": {
-    "versionCode": 13,
-    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.10.0/Hefesto.apk",
-    "sha256": "6c06b48dd50ea6ceb1f95a04b8fc8cc891ce955b3a4633b44602908a6e03a41d",
+    "versionCode": 14,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.11.0/Hefesto.apk",
+    "sha256": "8f83638fcacb7d6cd29d331cf235753422ae2b468282f3edf171c1d575790dc8",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "pc": {
-    "versao": "1.10.0",
-    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.10.0/hefesto-web.json",
-    "sha256": "c9389c887c893dc8c3f32a96003142ae9724ac9e5f0eaee62dbcef4302cd05fa",
+    "versao": "1.11.0",
+    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.11.0/hefesto-web.json",
+    "sha256": "d5774b1ec26af1793432bf1df68dd9e4d397122b171124092c7297b481b2e357",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "web": {
