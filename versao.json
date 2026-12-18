@@ -1,22 +1,20 @@
 {
-  "versao": "1.11.0",
-  "build": 14,
+  "versao": "1.12.0",
+  "build": 15,
   "notas": [
-    "Pincéis inteligentes (ferramenta nova, tecla S): 31 pincéis que desenham sozinhos, como rachadura, desgaste, pedregulho, flor, olho, zíper, costura, rebite, musgo, ferrugem e gotas. Cada um tem versão Pixel e HD.",
-    "O traço continua editável depois de desenhado: mova os pontos, mova ou gire o traço inteiro, e mude espaçamento, dentes e cores no painel Pincel.",
-    "Relevo (mapa de normal) em Sombra auto: aparece na tela e sai na exportação, em PNG e dentro do GLB.",
-    "Interface um pouco menor, com o tamanho ajustável em Configurações > Tamanho da interface."
+    "Materiais Realista HD refeitos com fotos reais de textura: madeira, tijolo, pedra, grama, metal, ouro, tecido, couro e mais.",
+    "Materiais Cartoon redesenhados: pedra, calçamento, lava, metal, ouro, gelo, areia, terra, grama, neve e cristal."
   ],
   "android": {
-    "versionCode": 14,
-    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.11.0/Hefesto.apk",
-    "sha256": "8f83638fcacb7d6cd29d331cf235753422ae2b468282f3edf171c1d575790dc8",
+    "versionCode": 15,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.12.0/Hefesto.apk",
+    "sha256": "c4880f9bb11fe560cdbac5f8550d1cbfd223d1c5c64ed103ec5c3f33f11ac619",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "pc": {
-    "versao": "1.11.0",
-    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.11.0/hefesto-web.json",
-    "sha256": "d5774b1ec26af1793432bf1df68dd9e4d397122b171124092c7297b481b2e357",
+    "versao": "1.12.0",
+    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.12.0/hefesto-web.json",
+    "sha256": "66a357b484a21f706e1c48f069766a4c52dbfbf46afff086479f2e77d8bef237",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "web": {
