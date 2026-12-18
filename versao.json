@@ -1,22 +1,22 @@
 {
-  "versao": "1.8.1",
-  "build": 11,
+  "versao": "1.9.0",
+  "build": 12,
   "notas": [
-    "Escolher um material não abre mais o aviso de Aplicar. Para aplicar, use os 3 pontinhos do material.",
-    "A roda de cor fica sempre redonda, em qualquer tamanho do painel.",
-    "Ctrl + rodinha do mouse mostra o tamanho do pincel no modelo na hora, sem precisar mexer o mouse.",
-    "Ícone novo: o cubo de grama, terra e pedra."
+    "Logo do topo não fica mais amassada no celular.",
+    "Metais refeitos: Metal, Ouro e Metal enferrujado agora servem em qualquer objeto (sem placa e parafusos). Novos: Ferro, Cobre e Prata. Gelo refeito.",
+    "Biblioteca com abas Pixel e Cartoon, com 16 materiais cartoon novos.",
+    "Girar textura: botão ↻ 90° em Ajustes > Material e nos 3 pontinhos do material (ex.: tábuas deitadas ou em pé)."
   ],
   "android": {
-    "versionCode": 11,
-    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.8.1/Hefesto.apk",
-    "sha256": "ee6335426d117017e44400f6e9a542c52f1237cdf567fdb5abce94e8bc2c6e63",
+    "versionCode": 12,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.9.0/Hefesto.apk",
+    "sha256": "926add19084bd955470c97fddcc48285feca337da3e6fb20d82df669e518dc68",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "pc": {
-    "versao": "1.8.1",
-    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.8.1/hefesto-web.json",
-    "sha256": "773fc23e1caea7a409469e0f925f6196651416f5a9c7061e5ead4d1c582890c0",
+    "versao": "1.9.0",
+    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.9.0/hefesto-web.json",
+    "sha256": "43bf9388f9cd7e8260d3c53f10236de6ffbd524032ed2825974a353ee356c39d",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "web": {
