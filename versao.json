@@ -1,21 +1,22 @@
 {
-  "versao": "1.8.0",
-  "build": 10,
+  "versao": "1.8.1",
+  "build": 11,
   "notas": [
-    "Triplanar de verdade: projeta pelos 3 eixos a partir da posição do modelo e mistura pela direção da superfície, sem usar a UV. Fica certo na esfera, no cone e no cilindro.",
-    "Triplanar com Transição, Mistura (suave ou pontilhada) e Direção da projeção (girar em X, Y e Z).",
-    "Tela inicial só com as formas úteis: cubo, esfera, cilindro, plano, pirâmide e cone."
+    "Escolher um material não abre mais o aviso de Aplicar. Para aplicar, use os 3 pontinhos do material.",
+    "A roda de cor fica sempre redonda, em qualquer tamanho do painel.",
+    "Ctrl + rodinha do mouse mostra o tamanho do pincel no modelo na hora, sem precisar mexer o mouse.",
+    "Ícone novo: o cubo de grama, terra e pedra."
   ],
   "android": {
-    "versionCode": 10,
-    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.8.0/Hefesto.apk",
-    "sha256": "b5d3d1c28505b8b97e3bef5ce098c5295ef5bc6b8b2ffc7152d9612c971478a2",
+    "versionCode": 11,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.8.1/Hefesto.apk",
+    "sha256": "ee6335426d117017e44400f6e9a542c52f1237cdf567fdb5abce94e8bc2c6e63",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "pc": {
-    "versao": "1.8.0",
-    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.8.0/hefesto-web.json",
-    "sha256": "86084f7f8262649960a3f0d38849edc2269c6cd89758efe8da96772c5dca35c2",
+    "versao": "1.8.1",
+    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.8.1/hefesto-web.json",
+    "sha256": "773fc23e1caea7a409469e0f925f6196651416f5a9c7061e5ead4d1c582890c0",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "web": {
