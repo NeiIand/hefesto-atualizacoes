@@ -1,19 +1,21 @@
 {
-  "versao": "1.7.1",
-  "build": 9,
+  "versao": "1.8.0",
+  "build": 10,
   "notas": [
-    "Versão de teste: confere se o aviso de atualização aparece. No PC, agora a atualização instala sozinha."
+    "Triplanar de verdade: projeta pelos 3 eixos a partir da posição do modelo e mistura pela direção da superfície, sem usar a UV. Fica certo na esfera, no cone e no cilindro.",
+    "Triplanar com Transição, Mistura (suave ou pontilhada) e Direção da projeção (girar em X, Y e Z).",
+    "Tela inicial só com as formas úteis: cubo, esfera, cilindro, plano, pirâmide e cone."
   ],
   "android": {
-    "versionCode": 9,
-    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.7.1/Hefesto.apk",
-    "sha256": "66106701d05920544660a7d4da6072d113ccf355dbb5ba39b6837b69a2d23c2e",
+    "versionCode": 10,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.8.0/Hefesto.apk",
+    "sha256": "b5d3d1c28505b8b97e3bef5ce098c5295ef5bc6b8b2ffc7152d9612c971478a2",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "pc": {
-    "versao": "1.7.1",
-    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.7.1/hefesto-web.json",
-    "sha256": "addb999d14a6ab37cb946c594e20c90d84733e45025ca7bd13f745b8eb33bfed",
+    "versao": "1.8.0",
+    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.8.0/hefesto-web.json",
+    "sha256": "86084f7f8262649960a3f0d38849edc2269c6cd89758efe8da96772c5dca35c2",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "web": {
