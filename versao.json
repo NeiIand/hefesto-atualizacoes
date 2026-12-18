@@ -1,22 +1,21 @@
 {
-  "versao": "1.9.0",
-  "build": 12,
+  "versao": "1.10.0",
+  "build": 13,
   "notas": [
-    "Logo do topo não fica mais amassada no celular.",
-    "Metais refeitos: Metal, Ouro e Metal enferrujado agora servem em qualquer objeto (sem placa e parafusos). Novos: Ferro, Cobre e Prata. Gelo refeito.",
-    "Biblioteca com abas Pixel e Cartoon, com 16 materiais cartoon novos.",
-    "Girar textura: botão ↻ 90° em Ajustes > Material e nos 3 pontinhos do material (ex.: tábuas deitadas ou em pé)."
+    "Nova aba Realista HD na biblioteca, com 16 texturas realistas: tábuas, madeira, tijolo, azulejo, concreto, mármore, pedra, calçamento, grama, terra, areia, metal escovado, metal enferrujado, ouro, tecido e couro.",
+    "As texturas HD ficam nítidas com textura de 1024 ou 2048 (ao abrir o modelo) ou com Pixels/unid. 128.",
+    "As texturas HD são criadas na hora em que você usa, então o app quase não ficou maior."
   ],
   "android": {
-    "versionCode": 12,
-    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.9.0/Hefesto.apk",
-    "sha256": "926add19084bd955470c97fddcc48285feca337da3e6fb20d82df669e518dc68",
+    "versionCode": 13,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.10.0/Hefesto.apk",
+    "sha256": "6c06b48dd50ea6ceb1f95a04b8fc8cc891ce955b3a4633b44602908a6e03a41d",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "pc": {
-    "versao": "1.9.0",
-    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.9.0/hefesto-web.json",
-    "sha256": "43bf9388f9cd7e8260d3c53f10236de6ffbd524032ed2825974a353ee356c39d",
+    "versao": "1.10.0",
+    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.10.0/hefesto-web.json",
+    "sha256": "c9389c887c893dc8c3f32a96003142ae9724ac9e5f0eaee62dbcef4302cd05fa",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "web": {
