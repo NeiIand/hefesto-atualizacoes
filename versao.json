@@ -1,20 +1,20 @@
 {
-  "versao": "1.12.1",
-  "build": 16,
+  "versao": "1.13.0",
+  "build": 17,
   "notas": [
-    "O Hefesto volta a focar só em pixel art: as abas Cartoon e Realista HD saíram da biblioteca e os pincéis inteligentes desenham sempre em pixel.",
-    "Projetos que já usavam Cartoon ou HD continuam abrindo iguais."
+    "Agora o Hefesto pede a chave de ativação na primeira vez que abre. Quem comprou recebe a chave por e-mail.",
+    "Cada chave funciona em até 3 aparelhos. Depois de ativado, ele abre direto."
   ],
   "android": {
-    "versionCode": 16,
-    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.12.1/Hefesto.apk",
-    "sha256": "d108ea610f53383b8462703a151ea05505d0316403de446d543fffdc3af5cfa2",
+    "versionCode": 17,
+    "apk": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.13.0/Hefesto.apk",
+    "sha256": "9359b4f6689f9ccb71c45fb1a81eae6ab7438b64714f2bbf4a996ec327f3075a",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "pc": {
-    "versao": "1.12.1",
-    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.12.1/hefesto-web.json",
-    "sha256": "d17375c4ca03309e5e584f82c05032dcd7dcce7bd38b27f4b55d1de2595dbab7",
+    "versao": "1.13.0",
+    "pacote": "https://raw.githubusercontent.com/NeiIand/hefesto-atualizacoes/main/v1.13.0/hefesto-web.json",
+    "sha256": "fc0ff7b61be69095626402188320b40b0c61ab14fbe9b7518d67f0a6ecfa4937",
     "pagina": "https://github.com/NeiIand/hefesto-atualizacoes"
   },
   "web": {
